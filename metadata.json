@@ -1,0 +1,6 @@
+{
+  "name": "AulaRegistro",
+  "description": "Plataforma profesional para el control de asistencia, trabajos, participación y detección temprana de riesgo de inasistencia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
